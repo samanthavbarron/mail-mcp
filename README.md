@@ -1,3 +1,8 @@
+<!-- moved-to-tangled -->
+> [!IMPORTANT]
+> **This repository has moved to [tangled.org/samantha.wiki/mail-mcp](https://tangled.org/samantha.wiki/mail-mcp).**
+> This GitHub copy is archived and no longer updated.
+
 <p align="center">
   <h1 align="center">mail-mcp</h1>
   <p align="center">
